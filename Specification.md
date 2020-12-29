@@ -21,7 +21,7 @@ This is the root document object of the Fluid document.
 | Field Name | Type | Description |
 |--|--|--|
 | fluid | `string` | **REQUIRED.** This string MUST be the semantic version number of the Fluid Specification version that the document uses. The fluid field SHOULD be used by tooling specifications and clients to interpret the document. This is not related to the API info.version string. |
-| info | [Info Object](https://dev.azure.com/Uprate/Fluid/_wiki/wikis/Fluid.wiki/5/Specification?anchor=info-object) | **REQUIRED**. Provides metadata about the API. The metadata MAY be used by tooling as required. |
+| info | [Info Object](https://https://github.com/go-fluid/fluid/wiki/Specification?anchor=info-object) | **REQUIRED**. Provides metadata about the API. The metadata MAY be used by tooling as required. |
 | servers | [[Server Object](https://dev.azure.com/Uprate/Fluid/_wiki/wikis/Fluid.wiki/5/Specification?anchor=server-object)] | An array of Server Objects, which provide connectivity information to a target server. If the servers property is not provided, or is an empty array, the default value would be a Server Object with a url value of /. |
 | models | Map[`string`,[Model Object](https://dev.azure.com/Uprate/Fluid/_wiki/wikis/Fluid.wiki/5/Specification?anchor=model-object)] | ???. Key must be plural form of model name in kebab-case. |
 | externalDocs | [External Documentation Object](https://dev.azure.com/Uprate/Fluid/_wiki/wikis/Fluid.wiki/5/Specification?anchor=external-documentation-object) | Additional external documentation. |
